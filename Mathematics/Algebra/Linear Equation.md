@@ -1,5 +1,7 @@
 ---
 date: 2025-12-12
+aliases:
+  - Linear
 ---
 $$
 a_1x_1 + a_2x_2 + ... + a_n x_n = b
