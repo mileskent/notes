@@ -100,7 +100,7 @@ $$
 > $$
 
 > [!tip]- Generalized linear correlation coefficient derivation
-The process of deriving these coefficients in this manner is a pain in the ass. See [[Least Squares]] for how we can make this more straightforward.
+> The process of deriving these coefficients in this manner is a pain in the ass. See [[Least Squares]] for how we can make this more straightforward.
 
 
 By minimizing $SS_{E}$ with the corresponding $\beta$ values, we get our estimations
