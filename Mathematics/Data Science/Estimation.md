@@ -1,3 +1,6 @@
+---
+date: 2026-11-26
+---
 *Estimation* is guessing a [[Parameter]]
 * [[Point Estimation]] gives a single best guess
 * [[Confidence Interval]] gives a range of values with a confidence level

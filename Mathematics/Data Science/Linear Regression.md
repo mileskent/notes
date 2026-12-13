@@ -1,3 +1,6 @@
+---
+date: 2026-11-26
+---
 # Linear Regression
 Recall the goal of *Regression* is to create a function $f$ in the form $\vec{Y}_{i} =  f(\vec{X}_{i})$ by using our [[Sample|sample data]]. 
 * $\vec{X}$, the *predictor*, i.e. a vector of independent variable(s); domain

@@ -1,3 +1,6 @@
+---
+date: 2026-11-26
+---
 
 *Pearson Correlation* measures the linear association between two variables in a unitless scale.
 

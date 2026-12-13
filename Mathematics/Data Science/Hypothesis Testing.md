@@ -1,3 +1,6 @@
+---
+date: 2026-11-26
+---
 *Hypothesis Testing* is the process of making inference about a [[Parameter]] based on random sample [[Statistic|Statistics]].
 
 The premise of a Hypothesis Test with
