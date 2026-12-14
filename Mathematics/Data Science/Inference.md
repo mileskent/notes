@@ -8,6 +8,7 @@ It has two main branches
 	* [[Point Estimation]]
 	* [[Confidence Interval]]
 * [[Hypothesis Testing]]
+	* [[ANOVA]]
 
 # Estimation
 ![[Estimation]]

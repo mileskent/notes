@@ -9,5 +9,6 @@
     }
   ],
   "markdown:add-metadata-property": [],
-  "editor:delete-paragraph": []
+  "editor:delete-paragraph": [],
+  "markdown:toggle-preview": []
 }
