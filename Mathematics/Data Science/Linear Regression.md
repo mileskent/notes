@@ -112,12 +112,14 @@ $$
 \begin{align*}
 \hat{\beta_{0}} &= \overline{Y} - \hat{\beta_{1}} \overline{X}\\
 \hat{\beta}_{1} &= \frac{S_{xy}}{S_{xx}}= \frac{\displaystyle \sum^n_{i} Y_{i}(X_{i} - \overline{X})}
-{\displaystyle \sum^n_{i}(X_{i} - \overline{X})^2}
+{\displaystyle \sum^n_{i}(X_{i} - \overline{X})^2}\\
+S_{xy} &= \sum^n_{i=1} x_{i}^2 - \frac{1}{n}\left(\sum^n_{i=1} x_{i}\right)^2\\
+S_{xy} &= \sum^n_{i=1}x_{i}y_{i} - \frac{1}{n} \sum^n_{i=1}x_{i} \sum^n_{i=1}y_{i}
 \end{align*}
 $$
 
 
-# Pearson Correlation
+# Pearson Correlaion
 ![[Pearson Correlation]]
 
 We can also estimate correlation.
@@ -222,6 +224,14 @@ T_{1} = \frac{\hat{\beta}_{1} - E(\hat{\beta}_{1})}{\sqrt{ V(\hat{\beta}_{1}) }}
 \end{align*}
 $$
 
+And now for $\hat{Y}(x_{0})$ CI given predictor $x_{0}$
+$$
+\begin{aligned}
+T &= \frac{\hat{Y}(x_0) - E(Y \mid x_0)}{\sqrt{\hat{\sigma}^2 \left( \frac{1}{n} + \frac{(x_0 - \bar{x})^2}{S_{xx}} \right)}} \sim t_{n-2}\\
+E(Y \mid x_0) &\in \hat{Y}(x_0) \pm t_{\alpha/2,\, n-2} \sqrt{\hat{\sigma}^2 \left( \frac{1}{n} + \frac{(x_0 - \bar{x})^2}{S_{xx}} \right)}
+
+\end{aligned}
+$$
 # Residual Plot
 Earlier we defined the error terms $\epsilon_{i}$ as $\epsilon_{i} \sim\text{NID}(0,\sigma^2)$, which is *Normally and Independently Distributed*, which means that the errors follow a normal distribution about 0, with a variance of $\sigma^2$, such that all errors are independent from one another.
 
