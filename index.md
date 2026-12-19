@@ -1,6 +1,8 @@
 ---
 title: Welcome!
 ---
+![[Pasted image 20261219092824.png|400]]
+
 Hi 😺, Welcome to my notes. 
 
 There are about 2000 of them at this point, spanning a variety of topics, the structure of which is shown below.
