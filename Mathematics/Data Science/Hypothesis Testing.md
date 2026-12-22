@@ -51,7 +51,7 @@ H_{0}\ \text{true} & \text{Type I error } (\alpha) & \text{Confidence } (1-\alph
 H_{0}\ \text{false} & \text{Power } (1-\beta) & \text{Type II error } (\beta)
 \end{array}
 $$
-![[Pasted image 20261118232535.png]]
+![[Hypothesis-test-diagram-TwoSided.png|508]]
 * Type I error $\alpha$ is when you erroneously reject $H_{0}$
 	* e.g. Convicting an innocent defendant
 * Confidence $1-\alpha$ is when you correctly fail to reject $H_{0}$ when it is true

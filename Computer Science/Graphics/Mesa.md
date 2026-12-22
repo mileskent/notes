@@ -1,5 +1,5 @@
 ---
 date: 2025-01-07
 ---
-![[Pasted image 20251217181606.png|100]]
+![[Pasted image 20251217181606.png|200]]
 Whereas [[OpenGL]] is a specification, Mesa is the implementation of OpenGL for [[Linux]]. Windows and MacOS have their own implementations; MacOS and all other Apple OSes use [Metal](https://en.wikipedia.org/wiki/Metal_(API)).

@@ -53,7 +53,7 @@ $$
 z = |z|e^{i\phi} \implies
 \text{arg}\ z = \phi
 $$
-![[Pasted image 20251222173155.png|100]]
+![[Pasted image 20251222173155.png|195]]
 ### Complex Conjugate
 $$
 \overline{a + bi} = (a+bi)^* = a - bi
@@ -70,11 +70,12 @@ $$
 $$\text{Im}(z\overline{z}) = 0$$
 $$z\overline{z} = |z|^2$$
 Reflects across the Real axis.
-![[Pasted image 20251222172911.png|100]]
+![[Pasted image 20251222172911.png|172]]
 ### Magnitude
 Also called "Modulus"
 $$
 |a + bi| = \sqrt{a^2 + b^2} = \sqrt{(a+bi)(a-bi)}
 $$
-![[Pasted image 20251222173155.png|100]]
+![[Pasted image 20251222173155.png|200]]
+
 The magnitude is the $r$ in the figure.

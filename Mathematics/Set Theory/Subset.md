@@ -1,7 +1,7 @@
 ---
 date: 2026-01-11
 ---
-![[Pasted image 20251115200811.png|100]]
+![[Pasted image 20251115200811.png|200]]
 A part of a [[Set]]; Set A is a subset of B.
 
 # Definition

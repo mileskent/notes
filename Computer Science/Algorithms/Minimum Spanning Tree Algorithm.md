@@ -5,5 +5,5 @@ A [[Graph Algorithm]]. Find the [[Minimum Spanning Tree]](s) of a [[Computer Sci
 * [[Prim's Algorithm]]
 * [[Kruskal's Algorithm]]
 * [Borůvka's Algorithm](https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm)
-### See also
+# See also
 [[Minimum Spanning Tree]]

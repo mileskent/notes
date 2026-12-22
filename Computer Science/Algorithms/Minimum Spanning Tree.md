@@ -6,5 +6,5 @@ A [[Spanning Tree]] of a [[Computer Science/Algorithms/Graph]] that minimizes [[
 * e.g. Each house is a [[Vertex]], each [[Edge]] is [[Weight|Weighted]] according to the cost of connecting the given pair of houses, the problem is optimally connect a given [[Computer Science/Algorithms/Graph]] of houses into a WAN
 * Multiple MSTs may be possible for a single graph.
 * Any MST **must** include the minimum edge connecting the two [[Subgraph]]s left by **any** possible [[Graph Cut]] 
-### See also
+# See also
 [[Minimum Spanning Tree Algorithm]]

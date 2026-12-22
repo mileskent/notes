@@ -2,7 +2,7 @@
 date: 2026-01-11
 ---
 An unordered collection of elements
-![[Pasted image 20260111101439.png|100]]
+![[Pasted image 20260111101439.png|202]]
 # Notation
 Let $A, B$ be sets.
 

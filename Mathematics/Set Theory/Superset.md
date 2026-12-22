@@ -3,7 +3,7 @@ date: 2026-01-11
 ---
 
 
-![[Pasted image 20251115200811.png|100]]
+![[Pasted image 20251115200811.png|200]]
 A [[Set]] encompassing/extending another set; Set B is a subset of A.
 * A superset is the converse of a [[Subset]]. They are defined the same way, but the operands are swapped.
 * Exclusively using subsets is favored

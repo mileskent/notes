@@ -21,7 +21,8 @@ date: 2025-01-07
 > 	else return fib(n - 1) + fib(n - 2)
 > ```
 > The function calls for `fib(5)` look like this. There are many redundant calls being performed, and this redundant amount will increase exponentially with n, i.e. $O(2^n)$, which is bad.
-> ![[Pasted image 20250414201626.png|250]]
+>
+> ![[Pasted image 20250414201626.png|300]]
 > 
 >
 > A dynamic programming solution to the same problem looks like this
@@ -34,7 +35,8 @@ date: 2025-01-07
 > 	return num[n]
 > ```
 > So at the cost of storing previous subproblem solutions, we can calculate the same thing with fewer function calls, because we eliminate all redundant function calls. The resultant [[Time Complexity]] is $O(n)$ which is far better than that of the classic [[Recursion|recursive]] solution.
-> ![[Pasted image 20250414202127.png|100]]
+> 
+> ![[Pasted image 20250414202127.png|170]]
 > * The DP solution is usually based off of the intuitive solution, but then identifies redundancy and eliminates it through [[Memoization]]
 > * Note that the non-DP solution isn't always going to be recursive, and may have no [[Auxiliary Space Complexity]], but in this case it is so the memory tradeoff is not as much of a consideration. 
 
