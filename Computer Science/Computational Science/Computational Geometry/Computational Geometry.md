@@ -6,6 +6,7 @@ Computational Geometry is the study of [[Algorithm]]s and [[Data Structure]]s fo
 # Relevant Math
 - [[Geometry]]
 	- [[Differential Geometry]]
+		- [[Discrete Differential Geometry]]
 	- [[Algebraic Geometry]]
 - [[Linear Algebra]]
 	- [[Numerical Linear Algebra]]

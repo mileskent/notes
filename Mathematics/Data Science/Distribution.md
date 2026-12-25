@@ -6,7 +6,7 @@ date: 2026-10-15
 		* [[Discrete Uniform Distribution]]
 		* [[Discrete Bernoulli Distribution]], for the probability of a single successful [[Bernoulli Trial]]
 		* [[Discrete Binomial  Distribution]], like Bern but repeated; probability of x successes in n trials
-		* [[Discrete Geometric  Distribution]], like Bern but probability of x trials being the first success
+		* [[Discrete Geometric Distribution]], like Bern but probability of x trials being the first success
 		* [[Discrete Negative Binomial  Distribution]], like Geo, but the rth success rather than the first
 		* [[Discrete Poisson  Distribution]], probability of x [[Poisson Event]]s occuring in a fixed interval of time, for which $\lambda$ is the average rate of occurences per interval
 	* [[Continuous Distribution]]
