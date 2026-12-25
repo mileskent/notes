@@ -1,0 +1,12 @@
+{
+  "showRibbonH1": true,
+  "showRibbonH2": true,
+  "showRibbonH3": true,
+  "showRibbonH4": false,
+  "showRibbonH5": false,
+  "showRibbonH6": false,
+  "showRibbonSmart": true,
+  "showRibbonInc": false,
+  "showRibbonDec": false,
+  "defaultFoldStateOnOpen": "smart"
+}
