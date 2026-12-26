@@ -9,3 +9,4 @@ $$
 
 * Applied to a [[Power Spectrum]], erosion carves out any spectral peak narrower than $k$ bins, leaving only broad structures. Used as the first step in [[Morphological Opening]].
 * This is a [[Stencil]] operation: each output depends only on a fixed neighborhood of $k$ surrounding inputs, with a nonlinear min reduction instead of a weighted sum.
+* This is equivalent to a [[Minkowski Addition|Minkowski Difference]]

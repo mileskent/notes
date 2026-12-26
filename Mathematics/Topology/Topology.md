@@ -12,8 +12,11 @@ The study of properties of geometric [[Mathematical Object|Objects]] that do not
 ![[Homeomorphism]]
 
 # Manifolds
+## Manifold
 ![[Manifold]]
 
+## Surface
+![[Surface]]
 
 # Combinatorial Surfaces
 ![[Combinatorial Surface]]

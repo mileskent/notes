@@ -9,3 +9,4 @@ $$
 
 * Applied to a [[Power Spectrum]], dilation restores the spatial extent of broad structures that survived [[Morphological Erosion]]. Used as the second step in [[Morphological Opening]].
 * This is a [[Stencil]] operation: each output depends only on a fixed neighborhood of $k$ surrounding inputs, with a nonlinear max reduction instead of a weighted sum.
+* This is equivalent to a [[Minkowski Addition]]
